@@ -33,8 +33,8 @@ return {
                     "venv/",
                     "package%-lock",
                     "%.pb%..*",
-                    "%.o",
-                    "%.d",
+                    "%.o$",
+                    "%.d$",
                     "third_party/"
                 },
                 layout_config = {
